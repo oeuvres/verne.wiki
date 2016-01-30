@@ -1,1 +1,1 @@
-https://archive.org/details/texts - Clotilde Berne
+https://archive.org/details/texts - Clotilde Berne - Robin Beaudoin - Elise Delannoy - Adrien Lopez
