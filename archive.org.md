@@ -11,7 +11,7 @@ Le site dispose de son propre serveur de téléchargement, ainsi, les fichiers o
 
 **Le niveau d'informatisation :**
 
-Lorsque nous visionnons les ouvrages de Jules Verne directement sur le site, le niveau d'informatisation correspond aux critères du niveau 4. En effet, archive.org proposent des éditions philologiques qui mettent un soin particulier à imiter le papier. La navigation possible dans le texte ne se fait pas numériquement, chapitre par chapitre ; elle imite au contraire les caractéristiques d'un véritable ouvrage, que l'on peut « feuilleter » par le biais du curseur de la souris.
+Lorsque nous visionnons les ouvrages de Jules Verne directement sur le site, le niveau d'informatisation correspond aux critères du niveau 4. En effet, *archive.org* proposent des éditions philologiques qui mettent un soin particulier à imiter le papier. La navigation possible dans le texte ne se fait pas numériquement, chapitre par chapitre ; elle imite au contraire les caractéristiques d'un véritable ouvrage, que l'on peut « feuilleter » par le biais du curseur de la souris.
 
 Lorsqu'on se concentre en revanche sur le format « full text » (celui qui va nous intéresser en priorité comme nous le verrons un peu plus loin), le niveau d'informatisation est le niveau 3 : nous pouvons naviguer dans le texte brut, en revanche celui-ci présente peu de mises en forme excepté la numérotation des pages et les chapitres. 
 
