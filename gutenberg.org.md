@@ -7,4 +7,4 @@ Les textes sont d'une bonne qualité avec dans la plupart des cas une structurat
 La source est précisée dans le texte liminaire : **ebooksgratuits**.
 Dans l'ensemble on a une transcription de qualité quoiqu'un peu irrégulière (niveau 2).
 
-Les formats EPUB, recoupent les mêmes qualités ou défauts des textes en format html, certains n'ont pas de table des matières (_Cinq semaines en ballon _par exemple), et comprennent des fautes d'orthographe/coquilles déjà repérées dans le texte en html. Les formats EPUB sont proposés avec ou sans illustration, le seul problème étant que dans quelques textes qui incluent des illustrations, elles n'y sont pas. 
+Les formats EPUB, recoupent les mêmes qualités ou défauts des textes en format html, certains n'ont pas de table des matières (_Cinq semaines en ballon_ par exemple), et comprennent des fautes d'orthographe/coquilles déjà repérées dans le texte en html. Les formats EPUB sont proposés avec ou sans illustration, le seul problème étant que dans quelques textes qui incluent des illustrations, elles n'y sont pas. 
