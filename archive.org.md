@@ -2,7 +2,7 @@ https://archive.org/details/texts - Clotilde Berne - Robin Beaudoin - Elise Dela
 
 **Présentation générale :** 
 
-Le site internet archive.org est un organisme associatif à but non-lucratif qui a pour projet de rassembler et de proposer à l'internaute une librairie exhaustive de tous les textes libres de droits.  Ce site étant en anglais, il s'adresse avant tout à un public anglo-saxon, mais le nombre des textes disponibles en français est en augmentation constante. Il peut être difficile pour un non-anglophone de trouver les textes selon les critères choisis, heureusement, le site dispose d'une recherche avancée, et nous pouvons même affiner la recherche avec des critères personnalisés.
+Le site internet *archive.org* est un organisme associatif à but non-lucratif qui a pour projet de rassembler et de proposer à l'internaute une librairie exhaustive de tous les textes libres de droits.  Ce site étant en anglais, il s'adresse avant tout à un public anglo-saxon, mais le nombre des textes disponibles en français est en augmentation constante. Il peut être difficile pour un non-anglophone de trouver les textes selon les critères choisis, heureusement, le site dispose d'une recherche avancée, et nous pouvons même affiner la recherche avec des critères personnalisés.
 
 **A propos de Jules Vernes...**
 
