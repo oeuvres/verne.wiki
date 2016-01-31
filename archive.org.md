@@ -1,4 +1,4 @@
-https://archive.org/details/texts - Clotilde Berne - Robin Beaudoin - Elise Delannoy - Adrien Lopez
+https://archive.org/details/texts - Clotilde Berne - Robin Beaudoin - Élise Delannoy - Adrien Lopez
 
 **Présentation générale :** 
 
