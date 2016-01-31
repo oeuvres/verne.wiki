@@ -13,7 +13,7 @@ Le site dispose de son propre serveur de téléchargement, ainsi, les fichiers o
 
 Le niveau d'uniformisation des textes proposés par *archive.org* correspond aux critères du niveau 4. En effet, archive.org proposent des éditions philologiques qui mettent un soin particulier à imiter le papier. La navigation possible dans le texte ne se fait pas numériquement, chapitre par chapitre ; elle imite au contraire les caractéristiques d'un véritable ouvrage, que l'on peut « feuilleter » par le biais du curseur de la souris. 
 
-**Les formats disponibles et les avantages du format « full text » :**
+**Les formats disponibles et les avantages et inconvénients du format « full text » :**
 
 Pour chacun des 30 textes disponibles, *archive.org* propose au moins 7 formats différents, mais la plupart d'entre eux ne sont d’aucune utilité pour un éditeur. Certains de ces formats sont spécifiques aux liseuses, comme les formats « Epub » et « Kindle ». Le format « Daisy » est celui du livre audio. *Archive.org* propose aussi des versions du texte réalisées avec OCR (fichiers ABBYY GZ), ou les pages de l’ouvrage numérisées en format image (en pdf ou dans un format intitulé « single page processed JP2 », qui permet de télécharger chaque page, la totalité étant rassemblée dans une archive .zip).
 
