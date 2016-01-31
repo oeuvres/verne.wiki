@@ -12,4 +12,6 @@ Suivant les recommandations _Best Practices for TEI in Libraries_, les documents
 
 Le format Word permettant une reprise facile et constitue un gain de temps dans un travail d'édition. Ces formats permettent de mettre en œuvre un travail d'adaptation du texte, pour améliorer par exemple : le stellage du texte (configuration de la police d'écriture, la mise en page du texte à l'écran, le stellage des paragraphes, etc.) mais également l'agrémenter de notes, de corrections, de liens ou encore d'images qui peuvent enrichir le texte et permettre ainsi d'augmenter le nombre de lecteur potentiel.  
   
-La page d'accueil indique :  **« Les documents ont été numérisés avec soin. Cependant, des erreurs ont pu nous échapper. Il est important de les signaler afin d'améliorer constamment les volumes »**. Si une relative confiance peut être accordée au site, il faut néanmoins rester vigilant. Ainsi, les principaux défauts des documents sont les erreurs d'OCR et les fautes d'orthographe.
+La page d'accueil indique :  **« Les documents ont été numérisés avec soin. Cependant, des erreurs ont pu nous échapper. Il est important de les signaler afin d'améliorer constamment les volumes »**. Si une relative confiance peut être accordée au site, il faut néanmoins rester vigilant. Ainsi, les principaux défauts des documents sont les erreurs d'OCR et les fautes d'orthographe.  
+  
+La Bibliothèque électronique du Québec est une source fiable pour notre projet de faire un livre électronique.
