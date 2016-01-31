@@ -9,9 +9,9 @@ Le site internet *archive.org* est un organisme associatif à but non-lucratif q
 En concentrant notre recherche, nous obtenons sur ce site un total de 30 textes de Jules Verne, en langue française, un chiffre assez pauvre étant donné le caractère prolifique de l'auteur, qui a publié plus de 130 œuvres. De plus, plusieurs textes de ce corpus sont répétés, nous trouvons cinq versions de Michel Strogoff et du *Tour du Monde en Quatre-vingt Jours*, et *L'Épave du Cynthia* apparaît en double. Faire le tri pour n'obtenir qu'une version de chacun des textes serait une perte de temps lors d'un travail d'édition. Le manque de résultats ne nous permet pas d'établir une édition des œuvres complètes de Jules Verne, mais la présence de ses textes les plus connus peut constituer un corpus de départ. 
 Le site dispose de son propre serveur de téléchargement, ainsi, les fichiers ont peu de chances de disparaître, au contraire des fichiers hébergés sur des serveurs tiers.
 
-**Le niveau d'uniformisation :**
+**Le niveau d'informatisation :**
 
-Le niveau d'uniformisation des textes proposés par *archive.org* correspond aux critères du niveau 4. En effet, archive.org proposent des éditions philologiques qui mettent un soin particulier à imiter le papier. La navigation possible dans le texte ne se fait pas numériquement, chapitre par chapitre ; elle imite au contraire les caractéristiques d'un véritable ouvrage, que l'on peut « feuilleter » par le biais du curseur de la souris. 
+Le niveau d'informatisation des textes proposés par *archive.org* correspond aux critères du niveau 4. En effet, archive.org proposent des éditions philologiques qui mettent un soin particulier à imiter le papier. La navigation possible dans le texte ne se fait pas numériquement, chapitre par chapitre ; elle imite au contraire les caractéristiques d'un véritable ouvrage, que l'on peut « feuilleter » par le biais du curseur de la souris. 
 
 **Les formats disponibles et les avantages et inconvénients du format « full text » :**
 
