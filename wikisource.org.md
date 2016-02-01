@@ -2,11 +2,11 @@ https://fr.wikisource.org Demangeat Estelle, Muteba Nina
 
 **Wikisource : points forts et points faibles d’une librairie en ligne** 
  
-**Quel niveau de structuration ? **
+**Quel niveau de structuration ?**
  
 Nous pouvons distinguer six niveaux de structuration informatique d’un texte: Wikisource se situe au troisième niveau. Pour constituer sa bibliothèque en lig# ne, il se sert majoritairement de bibliothèques numériques qui possèdent des OCR avec les fac-similés. Le site se sert notamment de Gallica (mode texte) et de Google Books (dont les textes sont téléchargeables en format Epub et peuvent être convertis en txt) la qualité de leur OCR est souve# nt bonne, de fait, le gain de temps est considérable. Si la source ne contient pas d’OCR, Wikisource recommande aux membres de sa communauté l’utilisation Internet Archive qui se charge d’ajouter l’OCR. Le texte océrisé est ensuite relu et corrigé par un membre de la communauté wikisource : nous nous trouvons donc bien  au niveau 3 relativement à notre page « niveau d’informatisation » puisque wikisource nous propose des traitements de textes « qui nous permettent de produire automatiquement un livre électronique  (epub) de qualité honorable » et qu’une présence humaine a raisonné le texte d’origine. 
  
-**L’état du corpus Jules Verne  **
+**L’état du corpus Jules Verne**
 
 Plusieurs personnes peuvent participer à l’élaboration de la bibliothèque numérique, en revanche, la qualité de reproduction du texte est relative à chaque personne participant à cette élaboration. Pour notre corpus Jules Verne nous remarquons une relecture attentive des textes, les coquilles ou erreurs typographiques sont souvent signalées et corrigées. 
 Il existe un système de signalétique qui permet de connaître l’avancement de l’édition du texte et de distinguer ainsi, les textes de qualités des textes qui n’ont pas encore été corrigés.  
