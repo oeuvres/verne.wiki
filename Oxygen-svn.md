@@ -26,7 +26,7 @@ Surtout ne commencez pas à travailler avant d’avoir obtenu une arborescence d
 
 L’opération consiste à tirer les fichiers depuis le serveur pour en avoir une copie locale. Le client SVN d’Oxygen se présente alors comme un explorateur de fichiers, représentant ce qui passe effectivement dans vos fichiers. Votre dossier de destination est dès lors muni d’un dossier caché, ` .svn `, qui fonctionne comme une base de données qui va permettre de traquer les modifications. Ce dossier est lu et modifié par le client SVN d’Oxygen, il peut être lu et modifié par d’autres applications subversion (ligne de commande, TortoiseSVN…).
 
-[[https://raw.githubusercontent.com/wiki/dramacode.github.io/images/svn-dossier-cache.png]]
+[[https://raw.githubusercontent.com/wiki/dramacode/dramacode.github.io/images/svn-dossier-cache.png]]
 
 Contrairement à une application commerciale comme DropBox, l’envoi de vos modifications n’est pas automatique (ce qui perturberait vos collègues), il est volontaire. Le client SVN Oxygen permet de (1) repérer les fichiers modifiés  (2) “livrer” (commit) vos modifications au serveur distant (3) sans oublier de donner un message à vos collègues. Une identification vous sera demandée, c’est votre nom et votre mot de passe GitHub.
 
